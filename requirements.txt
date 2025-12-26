@@ -1,0 +1,6 @@
+
+sqlalchemy
+duckdb-engine
+sqlalchemy
+duckdb
+bs4
